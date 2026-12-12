@@ -1,0 +1,180 @@
+name_en,name_ar,governorate,type,lat,lon
+Cairo,القاهرة,Cairo,capital,30.0444,31.2357
+Giza,الجيزة,Giza,capital,30.0131,31.2089
+Alexandria,الإسكندرية,Alexandria,capital,31.2001,29.9187
+Port Said,بورسعيد,Port Said,capital,31.2653,32.3019
+Suez,السويس,Suez,capital,29.9668,32.5498
+Ismailia,الإسماعيلية,Ismailia,capital,30.5965,32.2715
+Damietta,دمياط,Damietta,capital,31.4165,31.8133
+Mansoura,المنصورة,Dakahlia,capital,31.0409,31.3785
+Zagazig,الزقازيق,Sharqia,capital,30.5877,31.5020
+Banha,بنها,Qalyubia,capital,30.4667,31.1833
+Tanta,طنطا,Gharbia,capital,30.7865,31.0004
+Kafr El Sheikh,كفر الشيخ,Kafr El Sheikh,capital,31.1107,30.9388
+Shebin El Kom,شبين الكوم,Monufia,capital,30.5594,31.0119
+Damanhour,دمنهور,Beheira,capital,31.0341,30.4682
+Fayoum,الفيوم,Fayoum,capital,29.3084,30.8428
+Beni Suef,بني سويف,Beni Suef,capital,29.0661,31.0994
+Minya,المنيا,Minya,capital,28.1099,30.7503
+Asyut,أسيوط,Asyut,capital,27.1809,31.1837
+Sohag,سوهاج,Sohag,capital,26.5591,31.6948
+Qena,قنا,Qena,capital,26.1551,32.7160
+Luxor,الأقصر,Luxor,capital,25.6872,32.6396
+Aswan,أسوان,Aswan,capital,24.0889,32.8998
+Hurghada,الغردقة,Red Sea,capital,27.2579,33.8116
+Mersa Matruh,مرسى مطروح,Matrouh,capital,31.3543,27.2373
+El Kharga,الخارجة,New Valley,capital,25.4510,30.5465
+Arish,العريش,North Sinai,capital,31.1316,33.7984
+El Tor,الطور,South Sinai,capital,28.2417,33.6222
+Sharm El Sheikh,شرم الشيخ,South Sinai,city,27.9158,34.3300
+Dahab,دهب,South Sinai,city,28.5091,34.5136
+Marsa Alam,مرسى علم,Red Sea,city,25.0676,34.8789
+Safaga,سفاجا,Red Sea,city,26.7292,33.9365
+Ras Gharib,رأس غارب,Red Sea,city,28.3590,33.0800
+Siwa,سيوة,Matrouh,city,29.2032,25.5195
+El Alamein,العلمين,Matrouh,city,30.8330,28.9540
+Rosetta,رشيد,Beheira,city,31.4043,30.4163
+Edku,إدكو,Beheira,city,31.3070,30.2640
+Kafr El Dawwar,كفر الدوار,Beheira,city,31.1340,30.1280
+Wadi El Natrun,وادي النطرون,Beheira,city,30.3880,30.2980
+Abu Qir,أبو قير,Alexandria,city,31.3220,30.0630
+Port Fouad,بورفؤاد,Port Said,city,31.2560,32.3330
+Qantara,القنطرة,Ismailia,city,30.8530,32.3000
+Ain Sokhna,العين السخنة,Suez,city,29.6000,32.3400
+Bilbeis,بلبيس,Sharqia,city,30.4180,31.5610
+10th of Ramadan,العاشر من رمضان,Sharqia,city,30.3214,31.7387
+Abu Hammad,أبو حماد,Sharqia,city,30.5400,31.6740
+Faqous,فاقوس,Sharqia,city,30.7270,31.7960
+Minya Al Qamh,منيا القمح,Sharqia,city,30.5170,31.3580
+Mit Ghamr,ميت غمر,Dakahlia,city,30.7160,31.2570
+Sinbellawein,السنبلاوين,Dakahlia,city,30.8820,31.4770
+Talkha,طلخا,Dakahlia,city,31.0540,31.3770
+Belqas,بلقاس,Dakahlia,city,31.2260,31.3600
+Kafr El Zayat,كفر الزيات,Gharbia,city,30.8240,30.8140
+El Mahalla El Kubra,المحلة الكبرى,Gharbia,city,30.9700,31.1660
+Zifta,زفتى,Gharbia,city,30.7110,31.2370
+Quesna,قويسنا,Monufia,city,30.5660,31.1340
+Shubra El Kheima,شبرا الخيمة,Qalyubia,city,30.1286,31.2422
+Qalyub,قليوب,Qalyubia,city,30.1790,31.2060
+Obour City,العبور,Qalyubia,city,30.2280,31.4770
+6th of October,السادس من أكتوبر,Giza,city,29.9285,30.9188
+Sheikh Zayed,الشيخ زايد,Giza,city,30.0194,30.9739
+New Cairo,القاهرة الجديدة,Cairo,city,30.0300,31.4700
+Helwan,حلوان,Cairo,city,29.8414,31.3008
+Al Wasta,الواسطة,Beni Suef,city,29.3380,31.2050
+Beni Mazar,بني مزار,Minya,city,28.5020,30.8000
+Maghagha,مغاغة,Minya,city,28.6440,30.8420
+Samalut,سمالوط,Minya,city,28.3120,30.7110
+Mallawi,ملوي,Minya,city,27.7310,30.8410
+Dairut,ديروط,Asyut,city,27.5600,30.8110
+Manfalut,منفلوط,Asyut,city,27.3120,30.9700
+Abu Tig,أبو تيج,Asyut,city,27.0405,31.3180
+Tahta,طهطا,Sohag,city,26.7690,31.5020
+Akhmim,أخميم,Sohag,city,26.5614,31.7467
+Girga,جرجا,Sohag,city,26.3380,31.8910
+Farshut,فرشوط,Qena,city,26.0580,32.1590
+Nag Hammadi,نجع حمادي,Qena,city,26.0490,32.2410
+Dishna,دشنا,Qena,city,26.1290,32.4710
+Esna,إسنا,Luxor,city,25.2934,32.5557
+Edfu,إدفو,Aswan,city,24.9780,32.8742
+Kom Ombo,كوم أمبو,Aswan,city,24.4560,32.9280
+Abu Simbel,أبو سمبل,Aswan,city,22.3372,31.6258
+Innovation University,جامعة الابتكار,Sharqia,landmark,30.320751290641493, 31.73938061532952
+Abu Kabir,أبو كبير,Sharqia,city,30.7260,31.6700
+Hihya,هيهيا,Sharqia,city,30.6700,31.5900
+Maadi,المعادي,Cairo,city,29.9602,31.2569
+Nasr City,مدينة نصر,Cairo,city,30.0561,31.3300
+Heliopolis,مصر الجديدة,Cairo,city,30.0900,31.3200
+Shorouk City,مدينة الشروق,Cairo,city,30.1200,31.6000
+Badr City,مدينة بدر,Cairo,city,30.1300,31.7200
+Imbaba,إمبابة,Giza,city,30.0770,31.2080
+Haram,الهرم,Giza,city,29.9870,31.1390
+Badrashin,البدرشين,Giza,city,29.8500,31.4100
+Al Ayat,العياط,Giza,city,29.6200,31.2600
+Atfih,أطفيح,Giza,city,29.4100,31.2500
+Ausim,أوسيم,Giza,city,30.1200,31.1300
+Al Saff,الصف,Giza,city,29.5700,31.2800
+Kirdasa,كرداسة,Giza,city,29.9900,31.1100
+Bawiti,البويطي,Giza,city,28.3500,28.8700
+Borg El Arab,برج العرب,Alexandria,city,30.8500,29.6000
+Agami,العجمي,Alexandria,city,31.1000,29.7700
+Abu Hummus,أبو حمص,Beheira,city,31.1000,30.3100
+Kom Hamada,كوم حمادة,Beheira,city,30.7600,30.7000
+Itay El Barud,إيتاي البارود,Beheira,city,30.8800,30.6600
+Mahmoudiyah,المحمودية,Beheira,city,31.1800,30.5200
+Abu El Matamir,أبو المطامير,Beheira,city,30.9200,30.1700
+Desouk,دسوق,Kafr El Sheikh,city,31.1300,30.6500
+Baltim,بلطيم,Kafr El Sheikh,city,31.5600,31.0900
+Biyala,بيلا,Kafr El Sheikh,city,31.1900,30.9300
+Fuwwah,فوه,Kafr El Sheikh,city,31.2100,30.5500
+Metoubes,مطوبس,Kafr El Sheikh,city,31.3000,30.9900
+Sidi Salem,سيدي سالم,Kafr El Sheikh,city,31.3100,30.7400
+Burullus,البرلس,Kafr El Sheikh,city,31.5100,30.9700
+Samannoud,سمنود,Gharbia,city,30.9600,31.2400
+Basyoun,بسيون,Gharbia,city,30.9400,30.8200
+Qutur,قطور,Gharbia,city,30.9700,30.9600
+Menouf,منوف,Monufia,city,30.4600,30.9300
+Ashmoun,أشمون,Monufia,city,30.2900,30.9800
+Sadat City,مدينة السادات,Monufia,city,30.3600,30.5400
+Tala,تلا,Monufia,city,30.6800,30.9500
+Berket El Sab,بركة السبع,Monufia,city,30.6400,31.0800
+Sers El Layyan,سرس الليان,Monufia,city,30.4300,31.0000
+Aga,أجا,Dakahlia,city,30.9100,31.2900
+Dikirnis,دكرنس,Dakahlia,city,31.0900,31.5900
+Gamasa,جمصة,Dakahlia,city,31.4400,31.5200
+Manzala,المنزلة,Dakahlia,city,31.1600,31.9400
+Shirbin,شربين,Dakahlia,city,31.1900,31.5200
+El Matareya,المطرية,Dakahlia,city,31.1800,32.0300
+Ras El Bar,رأس البر,Damietta,city,31.5100,31.8300
+Faraskur,فارسكور,Damietta,city,31.3300,31.7200
+Kafr Saad,كفر سعد,Damietta,city,31.3700,31.6700
+Zarqa,الزرقا,Damietta,city,31.3100,31.6500
+Husseiniya,الحسينية,Sharqia,city,30.8600,31.8800
+Ibrahimiya,الإبراهيمية,Sharqia,city,30.7500,31.5600
+Salhiya,الصالحية,Sharqia,city,30.8100,32.0400
+Diyarb Negm,ديرب نجم,Sharqia,city,30.6400,31.5100
+Khanka,الخانكة,Qalyubia,city,30.2100,31.3600
+Khosous,الخصوص,Qalyubia,city,30.1700,31.2800
+Toukh,طوخ,Qalyubia,city,30.3500,31.2000
+Fayed,فايد,Ismailia,city,30.3100,32.3000
+Tel El Kebir,التل الكبير,Ismailia,city,30.5500,31.9400
+Ataka,عتاقة,Suez,city,29.9500,32.4800
+Rafah,رفح,North Sinai,city,31.2800,34.2400
+Sheikh Zuweid,الشيخ زويد,North Sinai,city,31.2200,34.1100
+Bir El Abd,بئر العبد,North Sinai,city,31.0200,33.0100
+El Hasana,الحسنة,North Sinai,city,30.4500,33.7800
+Nakhl,نخل,North Sinai,city,29.9100,33.7400
+Nuweiba,نويبع,South Sinai,city,29.0300,34.6600
+Taba,طابا,South Sinai,city,29.4900,34.9000
+Saint Catherine,سانت كاترين,South Sinai,city,28.5600,33.9500
+Ras Sudr,رأس سدر,South Sinai,city,29.5900,32.7100
+Abu Zenima,أبو زنيمة,South Sinai,city,29.0500,33.1000
+Abu Rudeis,أبو رديس,South Sinai,city,28.9000,33.1900
+Quseir,القصير,Red Sea,city,26.1000,34.2800
+Shalateen,شلاتين,Red Sea,city,23.1300,35.6100
+Halaib,حلايب,Red Sea,city,22.2200,36.6300
+El Gouna,الجونة,Red Sea,city,27.3900,33.6800
+Berenice,برنيس,Red Sea,city,23.9100,35.4800
+Sidi Barrani,سيدي براني,Matrouh,city,31.6100,25.9800
+Salloum,السلوم,Matrouh,city,31.5600,25.1600
+El Dabaa,الضبعة,Matrouh,city,31.0300,28.4400
+Mut,موط,New Valley,city,25.4900,28.9700
+Farafra,الفرافرة,New Valley,city,27.0600,27.9700
+Baris,باريس,New Valley,city,24.6900,30.6000
+Balat,بلاط,New Valley,city,25.5600,29.2600
+Tamiya,طامية,Fayoum,city,29.4700,30.9700
+Sinnuris,سنورس,Fayoum,city,29.4100,30.8600
+Ibshaway,إبشواي,Fayoum,city,29.3500,30.6800
+Itsa,إطسا,Fayoum,city,29.2300,30.7800
+Ihnasya,إهناسيا,Beni Suef,city,29.0800,30.9300
+Biba,ببا,Beni Suef,city,28.9300,30.9900
+Fashn,الفشن,Beni Suef,city,28.8300,30.9000
+Matay,مطاي,Minya,city,28.4200,30.7800
+Abu Qurqas,أبو قرقاص,Minya,city,27.9300,30.8400
+Abnub,أبنوب,Asyut,city,27.2700,31.1500
+El Badari,البداري,Asyut,city,26.9900,31.4100
+Maragha,المراغة,Sohag,city,26.7000,31.6000
+Balyana,البلينا,Sohag,city,26.2400,31.9900
+Qus,قوص,Qena,city,25.9200,32.7600
+Armant,أرمنت,Luxor,city,25.6100,32.5400
+Daraw,دراو,Aswan,city,24.3700,32.9300
